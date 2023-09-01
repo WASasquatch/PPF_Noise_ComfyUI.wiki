@@ -29,4 +29,16 @@ Like this, we can directly modify the weights of the prompts or these parameters
 This is a 768*768 2.1gen model picture. I scaled the Comfy interface to fill my 2560*1440 display
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/faa6257f-f25a-4ffc-8417-dd5bf0b046c1)
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/dc323b51-42d5-42b3-bc72-7c951d648c6f)
+Sometimes, something like this happens, where the character only appears in the corners of the image
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/8cb4d081-53e6-4339-b3ae-3dcf7ef162be)
+When this happens, switching to any model will generate distorted images
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/d2d66bdf-094f-43ef-894b-b8f5786f4723)
+some sampler will fix this,like eulera-karra
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/75225aaf-0025-46b6-8e6a-a488d0da9382)
+
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/c719d6ce-acfe-417c-98bc-0d4e1df672db)
+
+or you can add org noise
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/7108f8a6-856c-49b4-af28-95919408a546)
+
 
