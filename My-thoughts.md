@@ -40,5 +40,5 @@ some sampler will fix this,like eulera-karra
 
 or you can add org noise
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/7108f8a6-856c-49b4-af28-95919408a546)
-
+It seems that this is due to an error in accurately aligning the latent space of the VAE
 
