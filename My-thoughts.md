@@ -22,3 +22,11 @@ The six images are generated using different methods:  PPF with cfgrescale (this
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/c30dc7d1-fe55-4973-a920-3dfaacb77f83)
 
 This is for testing purposes, so it focuses more on comparison. In my ideal workflow, I would use ttnloder (for more diverse clip weight control), connected to ttnk sampler and plasmaK sampler (the results from these two samplers are different), with a high CFG value like 12, connected to cfgrescal. Once I find the setting with the highest sharpness for the PPF node, I would no longer make adjustments and control the generated images by controlling the weights of the prompts
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/d6ede6f9-6794-4fe6-b0c9-e8215149ee33)
+Like this, we can directly modify the weights of the prompts or these parameters: ppf scale 2-2048, cfg 8-20 or even higher, cfgrescal 0-1, and steps 20-50 perhaps. I usually iterate only 20 times
+
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/ee64f5ff-56da-4a4d-8553-2cae6f15de90)
+This is a 768*768 2.1gen model picture. I scaled the Comfy interface to fill my 2560*1440 display
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/faa6257f-f25a-4ffc-8417-dd5bf0b046c1)
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/dc323b51-42d5-42b3-bc72-7c951d648c6f)
+
