@@ -2,6 +2,13 @@ This is the workflow I built to more fully compare two types of noise. PPF looks
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/d992e56e-74fe-4fd5-abd3-d0945e28f158)
  When generating noise with CUDA, the results are different, especially the bright cyan in the upper right corner, which directly affects the color of the light in the generated image
 ![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/f43d88c9-2bfe-4432-b8c4-c6037b1cb7ba)
+
+This may be the setting with the highest sharpness in CUDA mode, without overly bright cyan
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/53f04737-a7de-4883-815d-cca04ed4ab28)
+I would choose CUDA mode for this cat. It's fluffy, cute, proportionate, and uniquely charming, despite being oddly ugly. The 768 resolution is just the interface scaled up to fill the 1440 screen. That way, I can still count those fur 
+![image](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/63cfcf7e-462c-4310-9763-425eaed19f64)
+
+
 The six images are generated using different methods:  PPF with cfgrescale (this feature is not enabled in the example), PPF with default noise, default noise only, PPF only without cfgrescale, plasma k sampler, and plasma sampler with 20% default noise
 ![plasma add_00070](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/7738330d-6a54-4dc9-b065-1b41850c0ae4)
 ![plasma ks unadd_00099](https://github.com/WASasquatch/PPF_Noise_ComfyUI/assets/3257317/e1b838d2-466a-4973-8c02-4bbfff4bab37)
